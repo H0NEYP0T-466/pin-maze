@@ -1,0 +1,22 @@
+# PIN-Based Filesystem Maze — generated vault folders
+vault/
+*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Logs
+.pin_maze_logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

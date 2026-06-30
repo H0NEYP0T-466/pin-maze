@@ -1,0 +1,5 @@
+python pin_maze.py --base ./vault --file ./secret.txt --pin 4660
+
+
+TO REMOVE:
+rmdir /s /q "path\to\folder"
