@@ -3,6 +3,7 @@ vault/
 */
 
 # Python
+linkedin-post.md
 __pycache__/
 *.py[cod]
 *.egg-info/
