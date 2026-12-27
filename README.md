@@ -1,4 +1,6 @@
-# pin-maze
+<h1 align="center">
+  <img src="docs/assets/banner.svg" width="100%" alt="pin-maze — An experimental filesystem tree">
+</h1>
 
 <p align="center">
 
