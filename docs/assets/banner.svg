@@ -1,16 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
-<title id="t">pin-maze — Filesystem maze</title><desc id="d">An illustrative maze of nested directory paths around a terminal-inspired nameplate. An experimental Python filesystem project, not encryption.</desc>
-<defs><pattern id="p" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M0 0H42V42" stroke="#344340" fill="none" opacity=".4"/></pattern><filter id="soft"><feGaussianBlur stdDeviation="5"/></filter></defs>
-<rect width="1200" height="360" rx="8" fill="#081b19"/><rect x="18" y="15" width="1164" height="330" fill="url(#p)" stroke="#25453d"/>
-<g stroke="#41635c" stroke-width="8" fill="none" stroke-linecap="square">
-<path d="M36 38h185v54h110v-54h108M36 90h121v55h177v-26h105M36 145h72v65h124v-36h99v65h108M36 210h38v109h125v-78h132v78h108M100 38v18h117M244 38v23h60M156 145v34M272 145v19M222 210v38M274 241v78M136 274h38M390 241v78"/>
-<path d="M761 38h95v65h119v-65h188M761 91h43v71h151v-30h208M761 220h101v-39h110v72h191M761 318h95v-63h68v63h239M911 38v37h37M1025 38v54h102M1095 132v70h68M1017 181h78M812 220v55M960 285h125v-32M1115 253v65"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d"><title id="t">pin-maze</title><desc id="d">A paper-cut labyrinth in perspective, a visual metaphor for a filesystem of decoy directories.</desc>
+<defs><linearGradient id="stone" x1="0" x2="1" y2="1"><stop stop-color="#f0e1bf"/><stop offset="1" stop-color="#bc9e6e"/></linearGradient><linearGradient id="side" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bd9c63"/><stop offset="1" stop-color="#54432f"/></linearGradient><radialGradient id="dust"><stop stop-color="#cda973"/><stop offset="1" stop-color="#6d5841"/></radialGradient><clipPath id="c"><rect width="1200" height="300" rx="15"/></clipPath></defs>
+<rect width="1200" height="300" rx="15" fill="#ede0cb"/><g clip-path="url(#c)">
+<path d="M562 174L879 -10 1265 109 950 310Z" fill="#55412f" opacity=".22" transform="translate(6 13)"/>
+<path d="M582 155L884 -20 1246 111 946 293Z" fill="url(#dust)"/>
+<g transform="matrix(1,-.52,1,.52,582,155)" stroke-linejoin="round">
+<rect width="310" height="335" fill="#91744d" stroke="#54402e" stroke-width="4"/>
+<g fill="none" stroke="#57442d" stroke-width="23" transform="translate(10 13)">
+<path d="M0 10H286V335H20V55H248V288H61V103H206V244H108V148H164V202H148"/>
+<path d="M20 180H61M61 288V335M206 103V55M248 205H286"/>
 </g>
-<g fill="#203c32" stroke="#75a48a" stroke-width="2"><path d="M76 68h18l8 7h37v27H76z"/><path d="M253 174h18l8 7h37v27h-63z"/><path d="M119 280h18l8 7h37v27h-63z"/><path d="M842 48h18l8 7h37v27h-63z"/><path d="M1010 149h18l8 7h37v27h-63z"/><path d="M1096 285h18l8 7h37v27h-63z"/></g>
-<g stroke="#C7F88D" fill="none" stroke-width="5" stroke-linejoin="round"><path d="M24 122h109v-48h102v43h111v50h93"/><path d="M761 167h83v44h106v-17h101v-87h125"/></g>
-<g fill="#C7F88D"><circle cx="24" cy="122" r="7"/><circle cx="1176" cy="107" r="7"/></g>
-<rect x="421" y="83" width="358" height="197" rx="10" fill="#0b1e1b" stroke="#C7F88D" stroke-width="3"/>
-<path d="M438 105h324M438 253h324" stroke="#44674f" stroke-width="1.5"/>
-<g text-anchor="middle" font-family="monospace" fill="#E7F9D3"><text x="600" y="146" font-size="17" letter-spacing="4">PYTHON CLI</text><text x="600" y="208" font-size="72" font-weight="900" letter-spacing="-4">pin-maze</text><text x="600" y="236" font-size="16" fill="#C7F88D">FILESYSTEM TREE EXPERIMENT</text></g>
-<text x="600" y="320" font-family="monospace" font-size="18" fill="#B3D5BB" text-anchor="middle">A maze of folders · not encryption</text>
+<g fill="none" stroke="url(#side)" stroke-width="14" transform="translate(5 6)"><path d="M0 10H286V335H20V55H248V288H61V103H206V244H108V148H164V202H148"/><path d="M20 180H61M61 288V335M206 103V55M248 205H286"/></g>
+<g fill="none" stroke="url(#stone)" stroke-width="12"><path d="M0 10H286V335H20V55H248V288H61V103H206V244H108V148H164V202H148"/><path d="M20 180H61M61 288V335M206 103V55M248 205H286"/></g>
+<rect x="128" y="165" width="24" height="25" rx="2" fill="#4d5a45" stroke="#cbd4b5" stroke-width="2"/>
+</g>
+<path d="M0 0H510L635 300H0Z" fill="#ede0cb"/>
+</g>
+<path d="M46 45V255M57 45V255" stroke="#ad8960" stroke-width="1" opacity=".5"/>
+<text x="84" y="164" fill="#2e2922" font-family="Georgia,serif" font-size="94" font-weight="bold" letter-spacing="-5">pin-maze</text>
+<text x="89" y="209" fill="#5b4935" font-family="Arial,sans-serif" font-size="26">A maze of directories</text>
 </svg>
